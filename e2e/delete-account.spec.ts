@@ -11,7 +11,7 @@ test('the account deletion page states who, how and what is kept', async ({ page
   expect(response?.status()).toBe(200);
 
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Dove Go');
-  await expect(page.getByRole('link', { name: /public@dovego\.it/ })).toBeVisible();
+  await expect(page.getByRole('link', { name: /hello@lumlark\.com/ })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'What is deleted' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'What is kept' })).toBeVisible();
 });

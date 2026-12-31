@@ -8,7 +8,7 @@ describe('emailShell', () => {
     const html = emailShell('<p>body</p>');
     assert.ok(html.includes('Dove Go'));
     assert.ok(html.includes('<p>body</p>'));
-    assert.ok(html.includes('public@dovego.it'));
+    assert.ok(html.includes('hello@lumlark.com'));
   });
 });
 
