@@ -31,7 +31,7 @@ tolgo.
 
 Grazie,
 Igor Ganov — dovego.it
-hello@lumlark.com`;
+public@lumlark.com`;
 
 const COMUNE = (t: Target): string => `Oggetto: calendario eventi di ${t.city} — segnalazione per la pagina Eventi
 
@@ -53,7 +53,7 @@ per qualsiasi verifica o correzione.
 
 Cordiali saluti,
 Igor Ganov — dovego.it
-hello@lumlark.com`;
+public@lumlark.com`;
 
 const LETTERS: Readonly<Record<Target['kind'], (t: Target) => string>> = {
   venue: VENUE,
